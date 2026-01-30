@@ -1,0 +1,82 @@
+{
+    "customers": [
+        {
+            "name": "yhy",
+            "phone": "021151311651651",
+            "email": "mrprogrammar17@gmail.com",
+            "address": "hydy4",
+            "date": "2026-01-30"
+        }
+    ],
+    "suppliers": [
+        {
+            "name": "zarq",
+            "phone": "21455445",
+            "email": "mrprogrammar17@gmail.com",
+            "address": "sbfbafjabdjfajfa",
+            "date": "2026-01-30"
+        }
+    ],
+    "raw_materials": [
+        {
+            "name": "bottles",
+            "quantity": 50.0,
+            "unit": "25gm",
+            "price": 2500.0,
+            "total_value": 125000.0,
+            "date": "2026-01-30"
+        }
+    ],
+    "finished_goods": [
+        {
+            "name": "bottles",
+            "quantity": 50.0,
+            "unit": "xyz",
+            "price": 500.0,
+            "total_value": 25000.0,
+            "date": "2026-01-30"
+        },
+        {
+            "name": "bottles",
+            "quantity": 50.0,
+            "unit": "xyz",
+            "price": 500.0,
+            "total_value": 25000.0,
+            "date": "2026-01-30"
+        },
+        {
+            "name": "bottles",
+            "quantity": 50.0,
+            "unit": "xyz",
+            "price": 500.0,
+            "total_value": 25000.0,
+            "date": "2026-01-30"
+        }
+    ],
+    "stock_in": [
+        {
+            "item": "oil",
+            "quantity": 80.0,
+            "unit": "xyz",
+            "price": 50000.0,
+            "total": 4000000.0,
+            "notes": "jo add krna chahen",
+            "date": "2026-01-30 00:55:35.035125"
+        }
+    ],
+    "stock_out": [],
+    "conversions": [],
+    "purchases": [
+        {
+            "supplier": "xyz",
+            "item": "caps",
+            "quantity": 10000.0,
+            "price": 6000.0,
+            "total": 60000000.0,
+            "notes": "xyz",
+            "date": "2026-01-30 00:56:28.978173"
+        }
+    ],
+    "sales": [],
+    "last_login": "2026-01-30 00:59:15.284529"
+}

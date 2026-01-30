@@ -1,0 +1,26 @@
+{
+    "customers": [
+        {
+            "name": "Kamran Arshad",
+            "mobile": "3569874585",
+            "address": "Hyderabad",
+            "added_date": "2026-01-30"
+        }
+    ],
+    "entries": [
+        {
+            "customer": "Kamran Arshad",
+            "amount": 3000.0,
+            "type": "Udhaar ➖",
+            "note": "dene",
+            "date": "2026-01-30"
+        },
+        {
+            "customer": "Kamran Arshad",
+            "amount": 3000.0,
+            "type": "Udhaar ➖",
+            "note": "dene",
+            "date": "2026-01-30"
+        }
+    ]
+}

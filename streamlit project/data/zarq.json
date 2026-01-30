@@ -1,0 +1,49 @@
+{
+    "customers": [],
+    "suppliers": [],
+    "raw_materials": [],
+    "finished_goods": [],
+    "stock_in": [],
+    "stock_out": [],
+    "conversions": [],
+    "purchases": [
+        {
+            "supplier": "zarq",
+            "item": "shampoo",
+            "quantity": 0.06,
+            "price": 0.09,
+            "total": 0.005399999999999999,
+            "notes": "hello",
+            "date": "2026-01-30 00:43:32.881943"
+        },
+        {
+            "supplier": "zarq",
+            "item": "shampoo",
+            "quantity": 0.06,
+            "price": 0.09,
+            "total": 0.005399999999999999,
+            "notes": "hello",
+            "date": "2026-01-30 00:43:37.289332"
+        },
+        {
+            "supplier": "zarq",
+            "item": "shampoo",
+            "quantity": 0.06,
+            "price": 0.09,
+            "total": 0.005399999999999999,
+            "notes": "",
+            "date": "2026-01-30 00:43:51.000741"
+        },
+        {
+            "supplier": "ftyfy",
+            "item": "bhyh",
+            "quantity": 52.0,
+            "price": 3000.0,
+            "total": 156000.0,
+            "notes": "",
+            "date": "2026-01-30 00:46:02.126261"
+        }
+    ],
+    "sales": [],
+    "last_login": "2026-01-30 00:50:39.941909"
+}

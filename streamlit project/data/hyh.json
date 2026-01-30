@@ -1,0 +1,30 @@
+{
+    "customers": [],
+    "suppliers": [],
+    "raw_materials": [
+        {
+            "name": "xyz",
+            "quantity": 50.0,
+            "unit": "50gm",
+            "price": 8000.0,
+            "total_value": 400000.0,
+            "date": "2026-01-31"
+        }
+    ],
+    "finished_goods": [
+        {
+            "name": "bottles",
+            "quantity": 20.0,
+            "unit": "xyz",
+            "price": 5000.0,
+            "total_value": 100000.0,
+            "date": "2026-01-31"
+        }
+    ],
+    "stock_in": [],
+    "stock_out": [],
+    "conversions": [],
+    "purchases": [],
+    "sales": [],
+    "last_login": "2026-01-31 01:02:54.264112"
+}
